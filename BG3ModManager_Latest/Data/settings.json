@@ -1,0 +1,21 @@
+{
+  "GameDataPath": "D:/SteamLibrary/steamapps/common/Baldurs Gate 3/Data",
+  "GameExecutablePath": "D:/SteamLibrary/steamapps/common/Baldurs Gate 3/bin/bg3.exe",
+  "ShiftListFocusOnSwap": false,
+  "ExtenderSettings": {
+    "LogFailedCompile": true
+  },
+  "ExtenderUpdaterSettings": {},
+  "Window": {
+    "X": -1.0,
+    "Y": -1.0,
+    "Width": -1.0,
+    "Height": -1.0
+  },
+  "Confirmations": {},
+  "LastUpdateCheck": 1797774465,
+  "LastOrder": "New0",
+  "LastImportDirectoryPath": "C:\\Users\\rhcar\\Downloads\\AdvancedTTSpells.7z 14429 1.1.9.2 2026-08-08T18-35Z 8VjzXu9bt",
+  "LastLoadedOrderFilePath": "",
+  "LastExtractOutputPath": ""
+}

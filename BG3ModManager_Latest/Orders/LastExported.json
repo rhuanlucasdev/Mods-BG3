@@ -1,0 +1,52 @@
+{
+  "Order": [
+    {
+      "UUID": "139ece33-1594-4bff-baa3-ec5e9dd8bbca",
+      "Name": "AdvancedTTSpells_ptBR"
+    },
+    {
+      "UUID": "44239626-ecd2-5e5e-ed4a-a08988db8896",
+      "Name": "Triple XP"
+    },
+    {
+      "UUID": "a2ffd0e4-c407-8642-2611-c934ea0b0a77",
+      "Name": "UnlockLevelCurve - Level 13-20 | Patch 8"
+    },
+    {
+      "UUID": "7d6712c3-3b64-e94d-6f1a-9de67678b44b",
+      "Name": "PixellBytes' Tactician Enhanced"
+    },
+    {
+      "UUID": "26922ba9-6018-5252-075d-7ff2ba6ed879",
+      "Name": "ImpUI (ImprovedUI)"
+    },
+    {
+      "UUID": "6324f71c-80f2-6c13-b2e8-1c3441fa6072",
+      "Name": "Extra encounters and Minibosses"
+    },
+    {
+      "UUID": "a33f6ead-093c-5f68-89ef-1722b980547e",
+      "Name": "More enemies in basic fights"
+    },
+    {
+      "UUID": "ea4f827e-2da8-616d-24f5-6882a126a25a",
+      "Name": "Dynamic Extra Encounters"
+    },
+    {
+      "UUID": "4f905004-5213-ed88-ce0e-35755fa09d17",
+      "Name": "Book of Wizards - 5e Wizard Subclasses"
+    },
+    {
+      "UUID": "fa49db03-caa7-49c8-7c76-e6c38b60267a",
+      "Name": "AdvancedTTSpells"
+    },
+    {
+      "UUID": "80fb12aa-1d82-4df4-af42-7beae9250fb2",
+      "Name": "P4 Bangs Bangs Everywhere"
+    },
+    {
+      "UUID": "0f86b73c-928c-033f-6d2d-abf4f06f462f",
+      "Name": "Jerinski's Alt Hairs"
+    }
+  ]
+}

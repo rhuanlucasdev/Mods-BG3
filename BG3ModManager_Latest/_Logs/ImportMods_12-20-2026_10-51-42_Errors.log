@@ -1,0 +1,5 @@
+File: C:\Users\rhcar\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AdvancedTTSpells_fa49db03-caa7-49c8-7c76-e6c38b60267a.pak
+Error:
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.IO.Stream.<CopyToAsync>g__Core|27_0(Stream source, Stream destination, Int32 bufferSize, CancellationToken cancellationToken)
+   at DivinityModManager.ViewModels.MainWindowViewModel.ImportArchiveAsync(Dictionary`2 builtinMods, ImportOperationResults taskResult, String archivePath, Boolean onlyMods, CancellationToken cts, Nullable`1 toActiveList)
